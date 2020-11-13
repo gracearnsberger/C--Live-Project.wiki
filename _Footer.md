@@ -1,1 +1,1 @@
-### Grace Arnsberger 2020&copy;
+### Grace Arnsberger 2020&copy; https://gracearnsberger.github.io/portfolio/
