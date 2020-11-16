@@ -10,5 +10,6 @@
 ![Change Password Code Snippet](https://scontent.xx.fbcdn.net/v/t1.15752-0/p280x280/125553175_735660883692444_3978615744433834040_n.png?_nc_cat=105&ccb=2&_nc_sid=ae9488&_nc_ohc=o0pTxK42Or4AX96sBrG&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=d96552c04f88386e43302d10c6c2947d&oe=5FD67148)
 
 * ### Change Layout of the Donor List Page & add a Modal:
- > I styled, organized, and exchanged data that displays on the donor list page of the website. I was able to use model, view, and controller pages to rearrange & change the information showing on the current page, edit some of it, and then display it all in a modal which will be called upon using a "details" button.![Donor List View ](https://files.slack.com/files-pri/TNW9GP9FT-F01EEKU4M5M/donorlistresult_webpage_png.png)
+ > I styled, organized, and exchanged data that displays on the donor list page of the website. I was able to use model, view, and controller pages to rearrange & change the information showing on the current page, edit some of it, and then display it all in a modal which will be called upon using a "details" button.
+![Donor List View ](https://files.slack.com/files-pri/TNW9GP9FT-F01EEKU4M5M/donorlistresult_webpage_png.png)
 
