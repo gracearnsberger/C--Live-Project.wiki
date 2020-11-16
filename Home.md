@@ -11,5 +11,5 @@
 
 * ### Change Layout of the Donor List Page & add a Modal:
  > I styled, organized, and exchanged data that displays on the donor list page of the website. I was able to use model, view, and controller pages to rearrange & change the information showing on the current page, edit some of it, and then display it all in a modal which will be called upon using a "details" button.
-![Donor List View ](file:///C:/Users/grace/Downloads/C%23%20Live%20Project%20Screenshots/Donor%20List/DonorListResult(webpage)png.png)
+![Donor List View ](https://lh3.googleusercontent.com/-hpMJXJ5FLG4/X7LoIrCa5II/AAAAAAAAIVA/QvW9D8T3AiU2h9eOGENakTe1-RtW6qi6ACLcBGAsYHQ/s512/DonorListResult%2528webpage%2529png.png)
 
